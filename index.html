@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>The Chilean Blend - Barra a Domicilio en Santiago</title>
+    <meta name="description" content="Barra a Domicilio en Santiago y Coctelería de Autor Premium. Barman para Eventos, Matrimonios y Cumpleaños en toda la Región Metropolitana.">
+    <meta name="keywords" content="barra a domicilio, barman a domicilio, coctelería, eventos, santiago, chile, the chilean blend, matrimonios, cumpleaños">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Share_Tech_Mono&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Share Tech Mono', monospace;
+            background-color: #070707;
+            color: #f0f0f0;
+        }
+        .font-display { font-family: 'Audiowide', cursive; }
+        .hero-bg {
+            background-size: contain;
+            background-position: center;
+            background-repeat:repeat;
+        }
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-color: rgba(0, 0, 0,0.5); /* Ligeramente más oscuro para contraste */
+            z-index: 1;
+        }
+        .hero-section > .container {
+            position: relative;
+            z-index: 2;
+        }
+        /* Estilos para Tabs (mejorando la conexión visual) */
+        .tab-active {
+            background-color: #00e0ff;
+            color: #0a0a0a;
+            box-shadow: 0 0 10px #00e0ff, 0 0 20px #00e0ff;
+            border-bottom-left-radius: 0 !important;
+            border-bottom-right-radius: 0 !important;
+        }
+        .tab-inactive {
+            background-color: #3f3f46;
+            color: #d4d4d8;
+        }
+        
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 24px;
+            height: 24px;
+            background: #ff00ff;
+            cursor: pointer;
+            border-radius: 50%;
+            box-shadow: 0 0 8px #ff00ff;
+        }
+        input[type="range"]::-moz-range-thumb {
+            width: 24px;
+            height: 24px;
+            background: #ff00ff;
+            cursor: pointer;
+            border-radius: 50%;
+            border: none;
+            box-shadow: 0 0 8px #ff00ff;
+        }
+        .neon-text-blue {
+            text-shadow: 0 0 5px #00e0ff, 0 0 10px #00e0ff, 0 0 15px #00e0ff, 0 0 20px #00e0ff;
+            color: #00e0ff;
+        }
+        .neon-button-blue {
+            box-shadow: 0 0 8px #00e0ff, 0 0 15px #00e0ff;
+            transition: all 0.3s ease-in-out;
+        }
+        .neon-button-blue:hover {
+            box-shadow: 0 0 12px #00e0ff, 0 0 25px #00e0ff, 0 0 35px #00e0ff;
+            transform: scale(1.05);
+            background-color: #00bfff;
+        }
+        .neon-input-focus:focus {
+            box-shadow: 0 0 5px #00e0ff, 0 0 10px #00e0ff;
+            border-color: #00e0ff;
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+    <header class="bg-black bg-opacity-50 backdrop-blur-sm fixed top-0 left-0 right-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center" role="navigation">
+            <a href="#hero" class="text-2xl font-display text-white neon-text-blue">
+                The Chilean Blend
+            </a>
+            <a href="#contacto" class="bg-blue-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-blue-700 transition-colors duration-300 neon-button-blue">
+                Cotizar
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-bg min-h-screen flex items-center justify-center text-center pt-20 hero-section">
+            <div class="container mx-auto px-6">
+                <img src="https://i.ibb.co/M5pgP4x4/logo-negro.png" alt="Logo de The Chilean Blend con un shaker de coctelería" class="max-w-xs md:max-w-sm mx-auto mb-8 animate-pulse" loading="lazy">
+                
+                <h1 class="text-4xl md:text-6xl font-display text-white leading-tight mb-4 neon-text-blue">The Chilean Blend</h1>
+                <h2 class="text-xl md:text-3xl text-cyan-400 mb-8 neon-text-blue">La Mejor Barra de Santiago, a Domicilio.</h2>
+                <p class="max-w-3xl mx-auto text-lg text-zinc-300 mb-10">
+                    ¿Cansado de lo mismo? Sorprende a tus invitados con una experiencia única. Llevamos el alma de la fiesta a tu casa, oficina o donde lo necesites.
+                </p>
+                <a href="#servicios" class="bg-blue-600 text-white font-bold text-lg px-8 py-4 rounded-lg neon-button-blue">
+                    Descubre Nuestros Servicios
+                </a>
+            </div>
+        </section>
+
+        <section id="servicios" class="py-20 bg-zinc-900">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-display text-white neon-text-blue">¿Por Qué Elegirnos?</h2>
+                    <p class="text-zinc-400 mt-2">Creamos experiencias memorables, un cóctel a la vez.</p>
+                </div>
+
+                <div class="max-w-4xl mx-auto">
+                    <div class="flex flex-wrap justify-center gap-2 mb-8" role="tablist">
+                        <button role="tab" aria-selected="true" data-tab="cocteleria" class="tab-button tab-active px-6 py-3 rounded-lg font-semibold transition-colors duration-300">🍸 Coctelería de Autor</button>
+                        <button role="tab" aria-selected="false" data-tab="profesional" class="tab-button tab-inactive px-6 py-3 rounded-lg font-semibold transition-colors duration-300">🧑‍💼 Servicio Profesional</button>
+                        <button role="tab" aria-selected="false" data-tab="musica" class="tab-button tab-inactive px-6 py-3 rounded-lg font-semibold transition-colors duration-300">🎶 Música & Ambiente</button>
+                        <button role="tab" aria-selected="false" data-tab="paquetes" class="tab-button tab-inactive px-6 py-3 rounded-lg font-semibold transition-colors duration-300">📦 Paquetes a Medida</button>
+                    </div>
+
+                    <div id="tab-content" class="bg-zinc-800 p-8 rounded-xl min-h-[200px]">
+                        <div id="cocteleria" role="tabpanel" class="tab-pane">
+                           <h3 class="text-2xl font-display text-blue-400 mb-4 ">Coctelería de Autor</h3>
+                           <p class="text-zinc-300">Diseñamos tragos exclusivos inspirados en tus gustos musicales o el tema de tu evento. ¡Desde el clásico "Mojito" hasta un "Bohemian Rhapsody"! Utilizamos ingredientes frescos y licores premium para garantizar un sabor inigualable en cada copa.</p>
+                        </div>
+                        <div id="profesional" role="tabpanel" class="tab-pane hidden">
+                             <h3 class="text-2xl font-display text-blue-400 mb-4 ">Servicio Profesional</h3>
+                           <p class="text-zinc-300">Olvídate del estrés y dedícate solo a disfrutar. Nos encargamos de absolutamente todo: insumos, cristalería de alta calidad, hielo, y un barman experto que atenderá a tus invitados con la mejor disposición y profesionalismo.</p>
+                        </div>
+                        <div id="musica" role="tabpanel" class="tab-pane hidden">
+                             <h3 class="text-2xl font-display text-blue-400 mb-4 ">Música & Ambiente</h3>
+                             <p class="text-zinc-300">Un buen cóctel se disfruta más con la música adecuada. Complementa tu evento con la mejor selección musical. Ofrecemos asesoría para crear la playlist perfecta o la opción de contratar a un DJ o músico profesional para una noche inolvidable.</p>
+                        </div>
+                        <div id="paquetes" role="tabpanel" class="tab-pane hidden">
+                             <h3 class="text-2xl font-display text-blue-400 mb-4 ">Paquetes Personalizados</h3>
+                             <p class="text-zinc-300">Cada evento es único. Por eso, nos adaptamos a tu presupuesto y necesidades. Ofrecemos paquetes flexibles ideales para cumpleaños, matrimonios, eventos de empresa y cualquier celebración que merezca ser legendaria.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="py-20 bg-zinc-950">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-display text-white neon-text-blue">¡Haz de tu Evento una Leyenda!</h2>
+                    <p class="text-zinc-400 mt-2">Completa este formulario y te enviaremos una cotización sin compromiso.</p>
+                </div>
+                
+                <div class="max-w-2xl mx-auto bg-zinc-900 p-8 rounded-xl shadow-2xl">
+                    <form id="quoteForm" class="space-y-6" action="https://api.web3forms.com/submit" method="POST">
+                        <input type="hidden" name="access_key" value="99e37158-58e9-401a-80e4-e7fe7dcea9f5">
+                        <input type="hidden" name="subject" value="Nueva Cotización Pagina Web de The Chilean Blend">
+                        <input type="hidden" name="from_name" value="Página Web - The Chilean Blend">
+                        <input type="hidden" name="recipient" value="thechileanblend@gmail.com">
+
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-zinc-300 mb-2">Nombre</label>
+                            <input type="text" id="name" name="Nombre" class="w-full bg-zinc-800 border-zinc-700 text-white rounded-lg p-3 focus:ring-2 neon-input-focus transition" placeholder="Tu nombre completo" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-zinc-300 mb-2">Correo Electrónico</label>
+                            <input type="email" id="email" name="Email" class="w-full bg-zinc-800 border-zinc-700 text-white rounded-lg p-3 focus:ring-2 neon-input-focus transition" placeholder="tucorreo@ejemplo.com" required>
+                        </div>
+                        <div>
+                            <label for="guests" class="block text-sm font-medium text-zinc-300 mb-2">Número de Invitados: <span id="guest-count" class="font-bold text-cyan-400 neon-text-blue">50</span></label>
+                            <input type="range" id="guests" name="Numero de Invitados" min="10" max="200" value="50" class="w-full h-2 bg-zinc-700 rounded-lg appearance-none cursor-pointer">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-zinc-300 mb-2">Servicios de Interés</label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <label class="flex items-center space-x-3 bg-zinc-800 p-3 rounded-lg"><input type="checkbox" name="Servicios[]" value="Barra de Cocteles" class="h-5 w-5 rounded text-blue-600 bg-zinc-700 border-zinc-600 focus:ring-blue-500"> <span class="text-zinc-200">Barra de Cócteles</span></label>
+                                <label class="flex items-center space-x-3 bg-zinc-800 p-3 rounded-lg"><input type="checkbox" name="Servicios[]" value="Servicio de Barman" class="h-5 w-5 rounded text-blue-600 bg-zinc-700 border-zinc-600 focus:ring-blue-500"> <span class="text-zinc-200">Servicio de Barman</span></label>
+                                <label class="flex items-center space-x-3 bg-zinc-800 p-3 rounded-lg"><input type="checkbox" name="Servicios[]" value="Asesoria Musical" class="h-5 w-5 rounded text-blue-600 bg-zinc-700 border-zinc-600 focus:ring-blue-500"> <span class="text-zinc-200">Asesoría Musical</span></label>
+                                <label class="flex items-center space-x-3 bg-zinc-800 p-3 rounded-lg"><input type="checkbox" name="Servicios[]" value="DJ / Musica en Vivo" class="h-5 w-5 rounded text-blue-600 bg-zinc-700 border-zinc-600 focus:ring-blue-500"> <span class="text-zinc-200">DJ / Música en Vivo</span></label>
+                            </div>
+                        </div>
+                        <button type="submit" id="submit-button" class="w-full bg-blue-600 text-white font-bold text-lg py-3 rounded-lg neon-button-blue">
+                            Solicitar Cotización
+                        </button>
+                    </form>
+                    <div id="form-success" class="hidden mt-6 text-center bg-green-900 border border-green-700 text-green-200 p-4 rounded-lg">
+                        <p class="font-bold">¡Gracias por tu cotización!</p>
+                        <p>Hemos recibido tu solicitud y te contactaremos a la brevedad. La página se refrescará en unos segundos...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-black py-10">
+        <div class="container mx-auto px-6 text-center text-zinc-400">
+            <p class="font-display text-xl text-white mb-4 neon-text-blue">The Chilean Blend</p>
+            <p>Teléfono: +56954717933</p>
+            <p>Instagram: <a href="https://instagram.com/thechileanblend" target="_blank" rel="noopener noreferrer" class="text-blue-400 hover:underline">@thechileanblend</a></p>
+            <p>Correo: <a href="mailto:thechileanblend@gmail.com" class="text-blue-400 hover:underline">thechileanblend@gmail.com</a></p>
+            <p class="mt-6 text-sm text-zinc-300">&copy; 2025 The Chilean Blend. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabs = document.querySelectorAll('.tab-button');
+            const panes = document.querySelectorAll('.tab-pane');
+            const quoteForm = document.getElementById('quoteForm');
+            const formSuccess = document.getElementById('form-success');
+            const submitButton = document.getElementById('submit-button');
+            const guestSlider = document.getElementById('guests');
+            const guestCount = document.getElementById('guest-count');
+
+            // --- Funcionalidad de Tabs ---
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    const target = tab.getAttribute('data-tab');
+                    
+                    tabs.forEach(t => {
+                        t.classList.remove('tab-active');
+                        t.classList.add('tab-inactive');
+                        t.setAttribute('aria-selected', 'false');
+                        t.classList.add('rounded-lg');
+                    });
+                    
+                    tab.classList.remove('tab-inactive', 'rounded-lg');
+                    tab.classList.add('tab-active');
+                    tab.setAttribute('aria-selected', 'true');
+                    tab.classList.add('rounded-tl-lg', 'rounded-tr-lg');
+                
+                    panes.forEach(pane => {
+                        pane.classList.toggle('hidden', pane.id !== target);
+                    });
+                });
+            });
+
+            // Inicializar el estilo del contenido para que coincida con el tab activo por defecto
+            const defaultTab = document.querySelector('.tab-button[aria-selected="true"]');
+            if (defaultTab) {
+                defaultTab.classList.remove('rounded-lg');
+                defaultTab.classList.add('rounded-tl-lg', 'rounded-tr-lg');
+            }
+
+
+            // --- Funcionalidad de Slider de Invitados ---
+            if (guestSlider) {
+                guestSlider.addEventListener('input', () => {
+                    guestCount.textContent = guestSlider.value;
+                });
+            }
+
+            // --- Lógica de Envío de Formulario CORREGIDA (manejo de checkboxes) ---
+            if (quoteForm) {
+                quoteForm.addEventListener('submit', async (e) => {
+                    e.preventDefault(); 
+
+                    const accessKeyInput = quoteForm.querySelector('input[name="access_key"]');
+                    if (accessKeyInput.value === 'YOUR_ACCESS_KEY_HERE') {
+                        alert('Error de configuración: La clave de acceso del formulario no ha sido establecida.');
+                        return;
+                    }
+                    
+                    const formData = new FormData(quoteForm);
+                    const data = {};
+
+                    // Iteramos para construir el objeto de datos, manejando los campos de array (checkboxes)
+                    for (let [key, value] of formData.entries()) {
+                        if (key.endsWith('[]')) { 
+                            key = key.slice(0, -2); // Elimina '[]' del nombre de la clave
+                            if (!data[key]) {
+                                data[key] = []; // Inicializa el campo como un array
+                            }
+                            data[key].push(value); // Añade el valor al array
+                        } else {
+                            data[key] = value; // Para los campos normales
+                        }
+                    }
+
+                    const json = JSON.stringify(data); // El JSON ya tiene los arrays correctos
+
+                    submitButton.disabled = true;
+                    submitButton.textContent = 'Enviando...';
+                    submitButton.classList.remove('neon-button-blue'); 
+
+                    try {
+                        const response = await fetch('https://api.web3forms.com/submit', {
+                            method: 'POST',
+                            headers: {
+                                'Content-Type': 'application/json',
+                                'Accept': 'application/json'
+                            },
+                            body: json
+                        });
+
+                        const result = await response.json();
+
+                        if (result.success) {
+                            // 1. Oculta el formulario
+                            quoteForm.classList.add('hidden');
+                            // 2. Muestra el mensaje de éxito
+                            formSuccess.classList.remove('hidden');
+                            // 3. Espera 4 segundos y luego refresca la página
+                            setTimeout(() => {
+                                location.reload();
+                            }, 4000); 
+                        } else {
+                            console.error('Error al enviar:', result);
+                            alert(result.message || 'Hubo un error al enviar la solicitud. Por favor, inténtalo de nuevo.');
+                            submitButton.disabled = false;
+                            submitButton.textContent = 'Solicitar Cotización';
+                            submitButton.classList.add('neon-button-blue');
+                        }
+                    } catch (error) {
+                        console.error('Error de conexión:', error);
+                        alert('Hubo un error de conexión. Por favor, revisa tu conexión e inténtalo de nuevo.');
+                        submitButton.disabled = false;
+                        submitButton.textContent = 'Solicitar Cotización';
+                        submitButton.classList.add('neon-button-blue');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
